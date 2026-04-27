@@ -1,0 +1,45 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  white-space: nowrap;
+}
+
+.badge__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+}
+
+.badge--default {
+  background-color: #deebff;
+  color: #0052cc;
+}
+
+.badge--success {
+  background-color: #dffcf0;
+  color: #216e4e;
+}
+
+.badge--warning {
+  background-color: #fff7d6;
+  color: #974f0c;
+}
+
+.badge--danger {
+  background-color: #ffeceb;
+  color: #ae2a19;
+}
+
+.badge--purple {
+  background-color: #eae6ff;
+  color: #5e4db2;
+}
